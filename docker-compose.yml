@@ -1,0 +1,26 @@
+version: "3.9"
+
+services:
+  stock-dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: stock-screener-pro
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data          # Persist SQLite database
+    restart: unless-stopped
+    environment:
+      - TZ=Asia/Bangkok
+    deploy:
+      resources:
+        limits:
+          memory: 2G
+          cpus: "2.0"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8501/_stcore/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s

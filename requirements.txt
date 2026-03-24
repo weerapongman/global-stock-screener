@@ -1,0 +1,22 @@
+# ═══════════════════════════════════════════════════════
+# Global Stock Screener Pro — Python Dependencies
+# ═══════════════════════════════════════════════════════
+# Install:  pip install -r requirements.txt
+# Run:      streamlit run app.py
+# ═══════════════════════════════════════════════════════
+
+# Core Framework
+streamlit>=1.32.0,<2.0
+
+# Stock Data (free, no API key)
+yfinance>=0.2.36,<1.0
+
+# Visualization
+plotly>=5.18.0,<6.0
+
+# Data Processing
+pandas>=2.1.0,<3.0
+numpy>=1.26.0,<2.0
+
+# HTTP (required by yfinance)
+requests>=2.31.0,<3.0
