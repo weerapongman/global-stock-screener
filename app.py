@@ -1214,7 +1214,7 @@ def render_login():
                         st.rerun()
                     else:
                         st.error("Invalid username or password.")
-            st.caption("Demo credentials: `admin` / `admin123`  or  `demo` / `demo123`")
+            #st.caption("Demo credentials: `admin` / `admin123`  or  `demo` / `demo123`")
 
         with tab_register:
             with st.form("register_form"):
